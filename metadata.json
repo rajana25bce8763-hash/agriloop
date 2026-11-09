@@ -1,0 +1,6 @@
+{
+  "name": "AgriLoop",
+  "description": "Minimalist e-commerce landing page for AgriLoop agritech startup, closing the loop on sustainable agriculture with biofertilizers, cocopeat, and coir fiber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
